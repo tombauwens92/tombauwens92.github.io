@@ -1,0 +1,1 @@
+var e=document.querySelector(`[data-clock]`);if(e){let t=e=>String(e).padStart(2,`0`),n=()=>{let r=new Date;e.textContent=`${r.getFullYear()}-${t(r.getMonth()+1)}-${t(r.getDate())} ${t(r.getHours())}:${t(r.getMinutes())}:${t(r.getSeconds())}`,e.dateTime=r.toISOString(),setTimeout(n,1e3-Date.now()%1e3)};n()}
