@@ -1,0 +1,31 @@
+<svg width="769" height="60" viewBox="0 0 769 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="12" height="12" fill="#191919"/>
+<rect x="12" width="12" height="12" fill="#191919"/>
+<rect x="36" width="12" height="12" fill="#191919"/>
+<rect x="48" width="12" height="12" fill="#191919"/>
+<rect x="24" y="12" width="12" height="12" fill="#191919"/>
+<rect x="24" y="24" width="12" height="12" fill="#191919"/>
+<rect x="24" y="36" width="12" height="12" fill="#191919"/>
+<rect y="48" width="12" height="12" fill="#191919"/>
+<rect x="24" y="48" width="12" height="12" fill="#191919"/>
+<rect x="294" width="12" height="12" fill="#191919"/>
+<rect x="306" width="12" height="12" fill="#191919"/>
+<rect x="282" y="12" width="12" height="12" fill="#191919"/>
+<rect x="318" y="12" width="12" height="12" fill="#191919"/>
+<rect x="282" y="24" width="12" height="12" fill="#191919"/>
+<rect x="294" y="24" width="12" height="12" fill="#191919"/>
+<rect x="306" y="24" width="12" height="12" fill="#191919"/>
+<rect x="282" y="36" width="12" height="12" fill="#191919"/>
+<rect x="318" y="36" width="12" height="12" fill="#191919"/>
+<rect x="282" y="48" width="12" height="12" fill="#191919"/>
+<rect x="294" y="48" width="12" height="12" fill="#191919"/>
+<rect x="306" y="48" width="12" height="12" fill="#191919"/>
+<path d="M85 60V48H73V12H85V0H109V12H121V48H109V60H85ZM85 47.52H109V12.48H85V47.52Z" fill="#191919"/>
+<path d="M145 60V0H157V12H169V24H181V36H169V24H157V60H145ZM193 60V24H181V12H193V0H205V60H193Z" fill="#191919"/>
+<path d="M349 60V12H361V0H385V12H397V60H385V36H361V60H349ZM361 24H385V12.48H361V24Z" fill="#191919"/>
+<path d="M433 60V48H421V0H433V48H457V60H433ZM457 48V0H469V48H457Z" fill="#191919"/>
+<path d="M505 60V48H493V0H505V48H517V60H505ZM541 48V0H553V48H541ZM529 60V48H517V12H529V48H541V60H529Z" fill="#191919"/>
+<path d="M577 60V0H613V12H589V24H613V36H589V48H613V60H577Z" fill="#191919"/>
+<path d="M637 60V0H649V12H661V24H673V36H685V0H697V60H685V48H673V36H661V24H649V60H637Z" fill="#191919"/>
+<path d="M733 12V0H769V12H733ZM757 48V36H733V24H721V12H733V24H757V36H769V48H757ZM721 60V48H757V60H721Z" fill="#191919"/>
+</svg>

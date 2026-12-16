@@ -1,0 +1,1 @@
+var e=document.querySelector(`[data-path]`);e&&(e.textContent=location.pathname);
